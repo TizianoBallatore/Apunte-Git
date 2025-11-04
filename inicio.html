@@ -20,27 +20,54 @@
         </tr>
 
         <tr>
-            <td>git init</td>
+            <td style="font-family: monospace; font-size: 20px;">git init</td>
             <td>Activa el git creando una carpeta .git que estará oculta, éste comando se ejecuta por única vez<br>
             <img src="img/git-init.png" alt="">
             </td>
         </tr>
 
         <tr>
-            <td>git config --global user.name "..."</td>
+            <td style="font-family: monospace; font-size: 20px;">git config --global user.name "..."</td>
             <td>El git requiere que se le especifique el nombre de usuario y el email, en caso contrario, no se podrán efectuar las copias de seguridad.<br>
             <img src="img/git-username.png" alt="">
             </td>
         </tr>
 
         <tr>
-            <td>git status</td>
-            <td>El git requiere que se le especifique el nombre de usuario y el email, en caso contrario, no se podrán efectuar las copias de seguridad.<br>
+            <td style="font-family: monospace; font-size: 20px;">git add .</td>
+            <td>Llevamos los archivos a zona de preparación, el punto significa "todo", pero también se puede llevar un solo archivo a zona de preparación indicandolo en lugar del punto.<br>
+            <img src="img/git-add.png" alt="">
+            </td>
+        </tr>
+
+
+        <tr>
+            <td style="font-family: monospace; font-size: 20px;">git status</td>
+            <td>Muestra por pantalla la lista de archivos de color verde que estarán en la zona de preparación y de color rojo a los que excluye de la zona de preparación<br>
             <img src="img/git-status.png" alt="">
             </td>
         </tr>
 
-        
+        <tr>
+            <td style="font-family: monospace; font-size: 20px;">git commit</td>
+            <td>Es para realizar la copia de seguridad del control de versiones<br>
+            <img src="img/git-commit.png" alt="">
+            </td>
+        </tr>
+
+        <tr>
+            <td style="font-family: monospace; font-size: 20px;">git log</td>
+            <td>Lista los commit realizados, especificando su código, fecha, hora, usuario, etc<br>
+            <img src="img/git-log.png" alt="">
+            </td>
+        </tr>
+
+        <tr>
+            <td style="font-family: monospace; font-size: 20px;">git restore --source=f39434162173987fa61d3d556a884af3a0088a0a .</td>
+            <td>Permite restaurar una copia realizada, acá es fundamental detallarle el código clave del commit seguido de un punto o un archivo específico.<br>
+            </td>
+        </tr>
+
     </table>
 
 </body>
